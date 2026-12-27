@@ -1,16 +1,16 @@
-## Hi there 👋
+# Egor Kondrashov
 
-<!--
-**ekondrashov25/ekondrashov25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Research Assistant at the Laboratory of Intelligent Sensor Systems,
+Central University.
 
-Here are some ideas to get you started:
+### Research interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Machine Learning
+- Multimodal Learning
+- Time Series Analysis
+- Human Dynamics
+- Machine Learning for Biology
+
+### Academic profile
+
+- [ORCID](https://orcid.org/0009-0001-3377-1261)
